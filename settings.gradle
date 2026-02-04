@@ -3,5 +3,6 @@ plugins {
 }
 
 rootProject.name = 'test_rgc'
+include('proto-schemas')
 include('services:users')
 include('services:checkout')

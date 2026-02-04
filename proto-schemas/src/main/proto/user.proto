@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package user;
 
-option java_package = "com.example.users.proto";
+option java_package = "com.example.proto";
 option java_outer_classname = "UserProto";
 
 service UserService {

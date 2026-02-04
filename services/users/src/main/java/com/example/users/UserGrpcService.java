@@ -1,8 +1,8 @@
 package com.example.users;
 
-import com.example.users.proto.UserProto.GetUserRequest;
-import com.example.users.proto.UserProto.GetUserResponse;
-import com.example.users.proto.UserServiceGrpc;
+import com.example.proto.UserProto.GetUserRequest;
+import com.example.proto.UserProto.GetUserResponse;
+import com.example.proto.UserServiceGrpc;
 import io.grpc.stub.StreamObserver;
 import net.devh.boot.grpc.server.service.GrpcService;
 

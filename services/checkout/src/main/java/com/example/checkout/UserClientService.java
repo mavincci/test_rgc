@@ -1,8 +1,8 @@
 package com.example.checkout;
 
-import com.example.checkout.proto.UserProto.GetUserRequest;
-import com.example.checkout.proto.UserProto.GetUserResponse;
-import com.example.checkout.proto.UserServiceGrpc;
+import com.example.proto.UserProto.GetUserRequest;
+import com.example.proto.UserProto.GetUserResponse;
+import com.example.proto.UserServiceGrpc;
 import net.devh.boot.grpc.client.inject.GrpcClient;
 import org.springframework.stereotype.Service;
 
