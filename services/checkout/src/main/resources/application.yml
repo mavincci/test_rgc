@@ -1,2 +1,7 @@
 server:
     port: 8082
+grpc:
+    client:
+        users:
+            address: static://localhost:9091
+            negotiationType: plaintext

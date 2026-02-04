@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package user;
+
+option java_package = "com.example.users.proto";
+option java_outer_classname = "UserProto";
+
+service UserService {
+  rpc GetUser(GetUserRequest) returns (GetUserResponse);
+}
+
+message GetUserRequest {
+  string user_id = 1;
+}
+
+message GetUserResponse {
+  string user_id = 1;
+  string name = 2;
+  string email = 3;
+}
