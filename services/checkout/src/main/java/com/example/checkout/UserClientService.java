@@ -8,14 +8,12 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class UserClientService {
-  
+
   @GrpcClient("users")
   private UserServiceGrpc.UserServiceBlockingStub userServiceStub;
-  
+
   public GetUserResponse getUser(String userId) {
-    GetUserRequest request = GetUserRequest.newBuilder()
-        .setUserId(userId)
-        .build();
+    GetUserRequest request = GetUserRequest.newBuilder().setUserId(userId).build();
     return userServiceStub.getUser(request);
   }
 }
